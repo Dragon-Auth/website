@@ -32,10 +32,10 @@ export default function ProductSection() {
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ delay: i * 0.1 }}
-            className="p-6 rounded-2xl bg-white/5 border border-white/10 hover:border-[#AEDC93]/50 transition-colors"
+            className="p-6 rounded-2xl bg-white/5 border border-white/10 hover:border-dragon-green/50 transition-colors"
           >
-            <div className="w-12 h-12 rounded-lg bg-[#AEDC93]/10 flex items-center justify-center mb-4">
-              <Icon icon={f.icon} className="w-6 h-6 text-[#AEDC93]" />
+            <div className="w-12 h-12 rounded-lg bg-dragon-green/10 flex items-center justify-center mb-4">
+              <Icon icon={f.icon} className="w-6 h-6 text-dragon-green" />
             </div>
             <h3 className="text-xl font-bold mb-2">{f.title}</h3>
             <p className="text-gray-400 text-sm">{f.desc}</p>

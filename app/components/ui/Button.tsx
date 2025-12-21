@@ -10,14 +10,14 @@ export const Button = ({ className = '', variant = 'default', ...props }: Button
   const variantClasses = {
     default: 'bg-white text-black hover:bg-gray-100', // Standard white button
     outline: 'border border-gray-700 hover:border-dragon-green text-white', // Standard dark mode outline
-    'outline-green': 'border border-[#AEDC93] text-[#AEDC93] hover:bg-[#AEDC93]/10', // Dragon Green Border
+    'outline-green': 'border border-dragon-green text-dragon-green hover:bg-dragon-green/10', // Dragon Green Border
     gradient: `
-      bg-gradient-to-r from-[#AEDC93] to-[#8db377] 
+      bg-gradient-to-r from-dragon-green to-[#8db377] 
       text-black 
       shadow-[0_0_15px_rgba(174,220,147,0.3)]
       hover:shadow-[0_0_20px_rgba(174,220,147,0.5)]
       hover:brightness-105
-      border border-[#AEDC93]/50
+      border border-dragon-green/50
     `
   };
 

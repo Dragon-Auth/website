@@ -47,6 +47,9 @@ export default function Home() {
         <div id="docs">
             <DocsSection />
         </div>
+        <div id="docs">
+            <DocsSection />
+        </div>
       </main>
 
       <Footer />
