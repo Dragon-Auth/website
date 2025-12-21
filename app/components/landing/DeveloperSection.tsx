@@ -11,7 +11,7 @@ export default function DeveloperSection() {
           initial={{ opacity: 0, x: -50 }}
           whileInView={{ opacity: 1, x: 0 }}
         >
-          <div className="flex items-center gap-2 text-[#AEDC93] mb-4">
+          <div className="flex items-center gap-2 text-dragon-green mb-4">
             <Icon icon="lucide:code" className="w-6 h-6" />
             <span className="font-mono">Developer First</span>
           </div>
@@ -24,7 +24,7 @@ export default function DeveloperSection() {
           <div className="space-y-4">
             {['Type-safe SDKs', 'React Hooks & Components', 'Edge-ready Middleware'].map((item, i) => (
               <div key={i} className="flex items-center gap-3">
-                <Icon icon="lucide:check-circle" className="w-5 h-5 text-[#AEDC93]" />
+                <Icon icon="lucide:check-circle" className="w-5 h-5 text-dragon-green" />
                 <span>{item}</span>
               </div>
             ))}
